@@ -1,178 +1,178 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "platform": "Apple Music",
   "scope": "US",
   "source": "Apple Marketing Tools",
   "items": [
     {
       "rank": 1,
-      "track": "Choosin' Texas",
-      "artist": "Ella Langley"
-    },
-    {
-      "rank": 2,
-      "track": "Last Thing You Need",
-      "artist": "Morgan Wallen"
-    },
-    {
-      "rank": 3,
       "track": "All I Want for Christmas Is You",
       "artist": "Mariah Carey"
     },
     {
-      "rank": 4,
-      "track": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard"
-    },
-    {
-      "rank": 5,
-      "track": "Been By Now",
-      "artist": "Morgan Wallen"
-    },
-    {
-      "rank": 6,
-      "track": "BbY WOW",
-      "artist": "KAROL G, Judeline & rusowsky"
-    },
-    {
-      "rank": 7,
-      "track": "Housewife",
-      "artist": "Tate McRae"
-    },
-    {
-      "rank": 8,
+      "rank": 2,
       "track": "Underneath the Tree",
       "artist": "Kelly Clarkson"
     },
     {
-      "rank": 9,
-      "track": "In A Minute",
-      "artist": "Lil Baby"
-    },
-    {
-      "rank": 10,
+      "rank": 3,
       "track": "Jingle Bell Rock",
       "artist": "Bobby Helms"
     },
     {
-      "rank": 11,
-      "track": "Janice STFU",
-      "artist": "Drake"
-    },
-    {
-      "rank": 12,
-      "track": "Stop The Wedding!",
-      "artist": "Ashe"
-    },
-    {
-      "rank": 13,
-      "track": "Freestyle",
-      "artist": "Lil Baby"
-    },
-    {
-      "rank": 14,
-      "track": "stupid song",
-      "artist": "Olivia Rodrigo"
-    },
-    {
-      "rank": 15,
-      "track": "WAIT FOR U (feat. Drake & Tems)",
-      "artist": "Future"
-    },
-    {
-      "rank": 16,
-      "track": "Solar Eclipse",
-      "artist": "Drake & Don Toliver"
-    },
-    {
-      "rank": 17,
-      "track": "Lies (feat. Lana Del Rey)",
-      "artist": "Zach Bryan & Lana Del Rey"
-    },
-    {
-      "rank": 18,
-      "track": "Be Her",
+      "rank": 4,
+      "track": "Choosin' Texas",
       "artist": "Ella Langley"
     },
     {
-      "rank": 19,
-      "track": "the cure",
-      "artist": "Olivia Rodrigo"
-    },
-    {
-      "rank": 20,
-      "track": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-      "artist": "Future"
-    },
-    {
-      "rank": 21,
-      "track": "I Can't Love You Anymore",
-      "artist": "Ella Langley & Morgan Wallen"
-    },
-    {
-      "rank": 22,
-      "track": "Best I Ever Had",
-      "artist": "Drake"
-    },
-    {
-      "rank": 23,
-      "track": "Wicked Games",
-      "artist": "The Weeknd"
-    },
-    {
-      "rank": 24,
-      "track": "Nicole Kidman",
-      "artist": "ADÉLA"
-    },
-    {
-      "rank": 25,
-      "track": "I'm The Problem",
-      "artist": "Morgan Wallen"
-    },
-    {
-      "rank": 26,
-      "track": "Dead Fresh",
-      "artist": "Lil Baby"
-    },
-    {
-      "rank": 27,
-      "track": "Frozen",
-      "artist": "Lil Baby"
-    },
-    {
-      "rank": 28,
-      "track": "March Madness",
-      "artist": "Future"
-    },
-    {
-      "rank": 29,
-      "track": "Marvins Room",
-      "artist": "Drake"
-    },
-    {
-      "rank": 30,
-      "track": "Girls Need Love",
-      "artist": "Summer Walker"
-    },
-    {
-      "rank": 31,
+      "rank": 5,
       "track": "Sleigh Ride",
       "artist": "The Ronettes"
     },
     {
-      "rank": 32,
-      "track": "Don't We",
+      "rank": 6,
+      "track": "Last Thing You Need",
       "artist": "Morgan Wallen"
+    },
+    {
+      "rank": 7,
+      "track": "The Christmas Song (Merry Christmas to You)",
+      "artist": "Nat \"King\" Cole"
+    },
+    {
+      "rank": 8,
+      "track": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard"
+    },
+    {
+      "rank": 9,
+      "track": "Been By Now",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "rank": 10,
+      "track": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin"
+    },
+    {
+      "rank": 11,
+      "track": "BbY WOW",
+      "artist": "KAROL G, Judeline & rusowsky"
+    },
+    {
+      "rank": 12,
+      "track": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams"
+    },
+    {
+      "rank": 13,
+      "track": "Last Christmas (Single Version)",
+      "artist": "Wham!"
+    },
+    {
+      "rank": 14,
+      "track": "It's Beginning To Look a Lot Like Christmas",
+      "artist": "Michael Bublé"
+    },
+    {
+      "rank": 15,
+      "track": "Housewife",
+      "artist": "Tate McRae"
+    },
+    {
+      "rank": 16,
+      "track": "Janice STFU",
+      "artist": "Drake"
+    },
+    {
+      "rank": 17,
+      "track": "In A Minute",
+      "artist": "Lil Baby"
+    },
+    {
+      "rank": 18,
+      "track": "Rockin' Around the Christmas Tree (Single)",
+      "artist": "Brenda Lee"
+    },
+    {
+      "rank": 19,
+      "track": "Santa Tell Me",
+      "artist": "Ariana Grande"
+    },
+    {
+      "rank": 20,
+      "track": "Like It's Christmas",
+      "artist": "Jonas Brothers"
+    },
+    {
+      "rank": 21,
+      "track": "Freestyle",
+      "artist": "Lil Baby"
+    },
+    {
+      "rank": 22,
+      "track": "stupid song",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "rank": 23,
+      "track": "the cure",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "rank": 24,
+      "track": "Best I Ever Had",
+      "artist": "Drake"
+    },
+    {
+      "rank": 25,
+      "track": "WAIT FOR U (feat. Drake & Tems)",
+      "artist": "Future"
+    },
+    {
+      "rank": 26,
+      "track": "Stop The Wedding!",
+      "artist": "Ashe"
+    },
+    {
+      "rank": 27,
+      "track": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+      "artist": "Future"
+    },
+    {
+      "rank": 28,
+      "track": "Lies (feat. Lana Del Rey)",
+      "artist": "Zach Bryan & Lana Del Rey"
+    },
+    {
+      "rank": 29,
+      "track": "Solar Eclipse",
+      "artist": "Drake & Don Toliver"
+    },
+    {
+      "rank": 30,
+      "track": "Marvins Room",
+      "artist": "Drake"
+    },
+    {
+      "rank": 31,
+      "track": "Be Her",
+      "artist": "Ella Langley"
+    },
+    {
+      "rank": 32,
+      "track": "Wicked Games",
+      "artist": "The Weeknd"
     },
     {
       "rank": 33,
-      "track": "Last Night",
-      "artist": "Morgan Wallen"
+      "track": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love"
     },
     {
       "rank": 34,
-      "track": "I'M DAT N***A",
-      "artist": "Future"
+      "track": "I Can't Love You Anymore",
+      "artist": "Ella Langley & Morgan Wallen"
     },
     {
       "rank": 35,
@@ -181,28 +181,28 @@
     },
     {
       "rank": 36,
-      "track": "Kacey Talk",
-      "artist": "YoungBoy Never Broke Again"
-    },
-    {
-      "rank": 37,
-      "track": "Snooze",
-      "artist": "SZA"
-    },
-    {
-      "rank": 38,
-      "track": "Broken Window Serenade",
-      "artist": "Whiskey Myers"
-    },
-    {
-      "rank": 39,
-      "track": "Sum 2 Prove",
+      "track": "Frozen",
       "artist": "Lil Baby"
     },
     {
+      "rank": 37,
+      "track": "A Holly Jolly Christmas (Single Version)",
+      "artist": "Burl Ives"
+    },
+    {
+      "rank": 38,
+      "track": "Mistletoe",
+      "artist": "Justin Bieber"
+    },
+    {
+      "rank": 39,
+      "track": "March Madness",
+      "artist": "Future"
+    },
+    {
       "rank": 40,
-      "track": "So Good (feat. Kendrick Lamar)",
-      "artist": "Jhené Aiko"
+      "track": "Nicole Kidman",
+      "artist": "ADÉLA"
     }
   ]
 }
