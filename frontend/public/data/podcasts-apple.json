@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "platform": "Apple Podcasts",
   "scope": "US",
   "source": "Apple Marketing Tools",
@@ -26,23 +26,23 @@
     },
     {
       "rank": 5,
-      "name": "Pod Save America",
-      "publisher": "Pod Save America"
-    },
-    {
-      "rank": 6,
       "name": "Pardon My Take",
       "publisher": "Barstool Sports"
     },
     {
+      "rank": 6,
+      "name": "Morbid",
+      "publisher": "Ash Kelley & Alaina Urquhart"
+    },
+    {
       "rank": 7,
-      "name": "This American Life",
-      "publisher": "This American Life"
+      "name": "Dateline NBC",
+      "publisher": "NBC News"
     },
     {
       "rank": 8,
-      "name": "Dateline NBC",
-      "publisher": "NBC News"
+      "name": "This American Life",
+      "publisher": "This American Life"
     },
     {
       "rank": 9,
@@ -51,53 +51,53 @@
     },
     {
       "rank": 10,
-      "name": "20/20",
-      "publisher": "ABC News"
-    },
-    {
-      "rank": 11,
-      "name": "SmartLess",
-      "publisher": "Jason Bateman, Sean Hayes, Will Arnett"
-    },
-    {
-      "rank": 12,
       "name": "48 Hours",
       "publisher": "48 Hours"
     },
     {
-      "rank": 13,
-      "name": "Morbid",
-      "publisher": "Ash Kelley & Alaina Urquhart"
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "name": "The Rest Is History",
       "publisher": "Goalhanger"
     },
     {
+      "rank": 12,
+      "name": "20/20",
+      "publisher": "ABC News"
+    },
+    {
+      "rank": 13,
+      "name": "Pod Save America",
+      "publisher": "Pod Save America"
+    },
+    {
+      "rank": 14,
+      "name": "SmartLess",
+      "publisher": "Jason Bateman, Sean Hayes, Will Arnett"
+    },
+    {
       "rank": 15,
-      "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
-      "publisher": "Exactly Right and iHeartPodcasts"
+      "name": "Armchair Expert with Dax Shepard",
+      "publisher": "Armchair Umbrella"
     },
     {
       "rank": 16,
-      "name": "Good Hang with Amy Poehler",
-      "publisher": "The Ringer"
-    },
-    {
-      "rank": 17,
       "name": "The Bible in a Year (with Fr. Mike Schmitz)",
       "publisher": "Ascension"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Stuff You Should Know",
       "publisher": "iHeartPodcasts"
     },
     {
+      "rank": 18,
+      "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
+      "publisher": "Exactly Right and iHeartPodcasts"
+    },
+    {
       "rank": 19,
-      "name": "The Mel Robbins Podcast",
-      "publisher": "Mel Robbins"
+      "name": "The Shawn Ryan Show",
+      "publisher": "Shawn Ryan"
     },
     {
       "rank": 20,
