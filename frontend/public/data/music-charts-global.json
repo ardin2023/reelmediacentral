@@ -1,147 +1,147 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "platform": "Spotify",
   "scope": "Global",
   "source": "Kworb",
   "items": [
     {
       "rank": 1,
-      "track": "=",
-      "artist": "Mariah Carey - All I Want for Christmas Is You",
-      "streams": 651,
+      "track": "+1",
+      "artist": "Wham! - Last Christmas",
+      "streams": 599,
       "url": null
     },
     {
       "rank": 2,
-      "track": "=",
-      "artist": "Wham! - Last Christmas",
-      "streams": 592,
+      "track": "-1",
+      "artist": "Mariah Carey - All I Want for Christmas Is You",
+      "streams": 658,
       "url": null
     },
     {
       "rank": 3,
-      "track": "+2",
+      "track": "=",
       "artist": "Brenda Lee - Rockin' Around The Christmas Tree",
-      "streams": 440,
+      "streams": 447,
       "url": null
     },
     {
       "rank": 4,
-      "track": "+2",
+      "track": "=",
       "artist": "Bobby Helms - Jingle Bell Rock",
-      "streams": 445,
+      "streams": 452,
       "url": null
     },
     {
       "rank": 5,
-      "track": "-1",
-      "artist": "Ashe - Stop The Wedding!",
-      "streams": 83,
+      "track": "=",
+      "artist": "Kelly Clarkson - Underneath the Tree",
+      "streams": 341,
       "url": null
     },
     {
       "rank": 6,
-      "track": "+2",
-      "artist": "Sia - Snowman",
-      "streams": 358,
+      "track": "=",
+      "artist": "Ariana Grande - Santa Tell Me",
+      "streams": 522,
       "url": null
     },
     {
       "rank": 7,
-      "track": "+2",
-      "artist": "Ariana Grande - Santa Tell Me",
-      "streams": 515,
+      "track": "=",
+      "artist": "Sia - Snowman",
+      "streams": 365,
       "url": null
     },
     {
       "rank": 8,
-      "track": "+2",
-      "artist": "Kelly Clarkson - Underneath the Tree",
-      "streams": 334,
+      "track": "=",
+      "artist": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
+      "streams": 315,
       "url": null
     },
     {
       "rank": 9,
-      "track": "-6",
-      "artist": "Justice - Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
-      "streams": 31,
+      "track": "+1",
+      "artist": "Andy Williams - It's the Most Wonderful Time of the Year",
+      "streams": 435,
       "url": null
     },
     {
       "rank": 10,
-      "track": "+4",
-      "artist": "Michael BublÃ© - It's Beginning to Look a Lot like Christmas",
-      "streams": 478,
+      "track": "+2",
+      "artist": "JosÃ© Feliciano - Feliz Navidad",
+      "streams": 353,
       "url": null
     },
     {
       "rank": 11,
-      "track": "-4",
-      "artist": "KAROL G - BbY WOW (w/ Judeline , rusowsky )",
-      "streams": 110,
+      "track": "+3",
+      "artist": "Michael BublÃ© - It's Beginning to Look a Lot like Christmas",
+      "streams": 485,
       "url": null
     },
     {
       "rank": 12,
       "track": "+1",
-      "artist": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
-      "streams": 308,
+      "artist": "The Ronettes - Sleigh Ride",
+      "streams": 300,
       "url": null
     },
     {
       "rank": 13,
-      "track": "-1",
-      "artist": "Andy Williams - It's the Most Wonderful Time of the Year",
-      "streams": 428,
+      "track": "-2",
+      "artist": "Ashe - Stop The Wedding!",
+      "streams": 90,
       "url": null
     },
     {
       "rank": 14,
-      "track": "+4",
-      "artist": "JosÃ© Feliciano - Feliz Navidad",
-      "streams": 346,
+      "track": "-5",
+      "artist": "KAROL G - BbY WOW (w/ Judeline , rusowsky )",
+      "streams": 117,
       "url": null
     },
     {
       "rank": 15,
-      "track": "+2",
-      "artist": "Olivia Rodrigo - the cure",
-      "streams": 192,
+      "track": "+4",
+      "artist": "Michael BublÃ© - Holly Jolly Christmas",
+      "streams": 381,
       "url": null
     },
     {
       "rank": 16,
-      "track": "+5",
-      "artist": "The Ronettes - Sleigh Ride",
-      "streams": 293,
+      "track": "=",
+      "artist": "Olivia Rodrigo - the cure",
+      "streams": 199,
       "url": null
     },
     {
       "rank": 17,
-      "track": "-6",
-      "artist": "Jamie Miller - Babydoll",
-      "streams": 57,
+      "track": "-2",
+      "artist": "Justice - Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+      "streams": 38,
       "url": null
     },
     {
       "rank": 18,
-      "track": "-2",
-      "artist": "Fuerza Regida - Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
-      "streams": 42,
+      "track": "+4",
+      "artist": "John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
+      "streams": 194,
       "url": null
     },
     {
       "rank": 19,
-      "track": "-4",
-      "artist": "Tate McRae - Housewife",
-      "streams": 45,
+      "track": "+1",
+      "artist": "Justin Bieber - Mistletoe",
+      "streams": 416,
       "url": null
     },
     {
       "rank": 20,
-      "track": "=",
-      "artist": "ADÃLA - Ain't In LA",
-      "streams": 124,
+      "track": "+1",
+      "artist": "Darlene Love - Christmas (Baby Please Come Home)",
+      "streams": 208,
       "url": null
     }
   ]
