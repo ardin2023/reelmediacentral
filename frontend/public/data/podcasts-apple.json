@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "platform": "Apple Podcasts",
   "scope": "US",
   "source": "Apple Marketing Tools",
@@ -31,28 +31,28 @@
     },
     {
       "rank": 6,
-      "name": "Morbid",
-      "publisher": "Ash Kelley & Alaina Urquhart"
-    },
-    {
-      "rank": 7,
       "name": "Dateline NBC",
       "publisher": "NBC News"
     },
     {
-      "rank": 8,
-      "name": "This American Life",
-      "publisher": "This American Life"
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "name": "The Bill Simmons Podcast",
       "publisher": "The Ringer"
     },
     {
+      "rank": 8,
+      "name": "Morbid",
+      "publisher": "Ash Kelley & Alaina Urquhart"
+    },
+    {
+      "rank": 9,
+      "name": "Pod Save America",
+      "publisher": "Pod Save America"
+    },
+    {
       "rank": 10,
-      "name": "48 Hours",
-      "publisher": "48 Hours"
+      "name": "This American Life",
+      "publisher": "This American Life"
     },
     {
       "rank": 11,
@@ -61,33 +61,33 @@
     },
     {
       "rank": 12,
-      "name": "20/20",
-      "publisher": "ABC News"
-    },
-    {
-      "rank": 13,
-      "name": "Pod Save America",
-      "publisher": "Pod Save America"
-    },
-    {
-      "rank": 14,
       "name": "SmartLess",
       "publisher": "Jason Bateman, Sean Hayes, Will Arnett"
     },
     {
-      "rank": 15,
-      "name": "Armchair Expert with Dax Shepard",
-      "publisher": "Armchair Umbrella"
+      "rank": 13,
+      "name": "48 Hours",
+      "publisher": "48 Hours"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "name": "The Bible in a Year (with Fr. Mike Schmitz)",
       "publisher": "Ascension"
     },
     {
+      "rank": 15,
+      "name": "The Mel Robbins Podcast",
+      "publisher": "Mel Robbins"
+    },
+    {
+      "rank": 16,
+      "name": "20/20",
+      "publisher": "ABC News"
+    },
+    {
       "rank": 17,
-      "name": "Stuff You Should Know",
-      "publisher": "iHeartPodcasts"
+      "name": "Armchair Expert with Dax Shepard",
+      "publisher": "Armchair Umbrella"
     },
     {
       "rank": 18,
@@ -96,8 +96,8 @@
     },
     {
       "rank": 19,
-      "name": "The Shawn Ryan Show",
-      "publisher": "Shawn Ryan"
+      "name": "Stuff You Should Know",
+      "publisher": "iHeartPodcasts"
     },
     {
       "rank": 20,
