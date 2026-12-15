@@ -1,147 +1,147 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-15",
   "platform": "Spotify",
   "scope": "Global",
   "source": "Kworb",
   "items": [
     {
       "rank": 1,
-      "track": "+1",
+      "track": "=",
       "artist": "Wham! - Last Christmas",
-      "streams": 599,
+      "streams": 606,
       "url": null
     },
     {
       "rank": 2,
-      "track": "-1",
+      "track": "=",
       "artist": "Mariah Carey - All I Want for Christmas Is You",
-      "streams": 658,
+      "streams": 665,
       "url": null
     },
     {
       "rank": 3,
-      "track": "=",
+      "track": "+1",
       "artist": "Brenda Lee - Rockin' Around The Christmas Tree",
-      "streams": 447,
+      "streams": 454,
       "url": null
     },
     {
       "rank": 4,
-      "track": "=",
+      "track": "-1",
       "artist": "Bobby Helms - Jingle Bell Rock",
-      "streams": 452,
+      "streams": 459,
       "url": null
     },
     {
       "rank": 5,
       "track": "=",
-      "artist": "Kelly Clarkson - Underneath the Tree",
-      "streams": 341,
+      "artist": "Ariana Grande - Santa Tell Me",
+      "streams": 529,
       "url": null
     },
     {
       "rank": 6,
       "track": "=",
-      "artist": "Ariana Grande - Santa Tell Me",
-      "streams": 522,
+      "artist": "Sia - Snowman",
+      "streams": 372,
       "url": null
     },
     {
       "rank": 7,
       "track": "=",
-      "artist": "Sia - Snowman",
-      "streams": 365,
+      "artist": "Kelly Clarkson - Underneath the Tree",
+      "streams": 348,
       "url": null
     },
     {
       "rank": 8,
       "track": "=",
-      "artist": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
-      "streams": 315,
+      "artist": "JosÃ© Feliciano - Feliz Navidad",
+      "streams": 360,
       "url": null
     },
     {
       "rank": 9,
-      "track": "+1",
-      "artist": "Andy Williams - It's the Most Wonderful Time of the Year",
-      "streams": 435,
+      "track": "=",
+      "artist": "Dean Martin - Let It Snow! Let It Snow! Let It Snow!",
+      "streams": 322,
       "url": null
     },
     {
       "rank": 10,
-      "track": "+2",
-      "artist": "JosÃ© Feliciano - Feliz Navidad",
-      "streams": 353,
+      "track": "=",
+      "artist": "Andy Williams - It's the Most Wonderful Time of the Year",
+      "streams": 442,
       "url": null
     },
     {
       "rank": 11,
-      "track": "+3",
-      "artist": "Michael BublÃ© - It's Beginning to Look a Lot like Christmas",
-      "streams": 485,
+      "track": "+1",
+      "artist": "The Ronettes - Sleigh Ride",
+      "streams": 307,
       "url": null
     },
     {
       "rank": 12,
-      "track": "+1",
-      "artist": "The Ronettes - Sleigh Ride",
-      "streams": 300,
+      "track": "-1",
+      "artist": "Ashe - Stop The Wedding!",
+      "streams": 97,
       "url": null
     },
     {
       "rank": 13,
-      "track": "-2",
-      "artist": "Ashe - Stop The Wedding!",
-      "streams": 90,
+      "track": "=",
+      "artist": "Michael BublÃ© - It's Beginning to Look a Lot like Christmas",
+      "streams": 492,
       "url": null
     },
     {
       "rank": 14,
-      "track": "-5",
+      "track": "=",
       "artist": "KAROL G - BbY WOW (w/ Judeline , rusowsky )",
-      "streams": 117,
+      "streams": 124,
       "url": null
     },
     {
       "rank": 15,
-      "track": "+4",
+      "track": "+1",
       "artist": "Michael BublÃ© - Holly Jolly Christmas",
-      "streams": 381,
+      "streams": 388,
       "url": null
     },
     {
       "rank": 16,
-      "track": "=",
-      "artist": "Olivia Rodrigo - the cure",
-      "streams": 199,
+      "track": "-1",
+      "artist": "Justice - Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+      "streams": 45,
       "url": null
     },
     {
       "rank": 17,
-      "track": "-2",
-      "artist": "Justice - Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
-      "streams": 38,
+      "track": "+2",
+      "artist": "Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "streams": 51,
       "url": null
     },
     {
       "rank": 18,
-      "track": "+4",
-      "artist": "John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
-      "streams": 194,
+      "track": "-1",
+      "artist": "Darlene Love - Christmas (Baby Please Come Home)",
+      "streams": 215,
       "url": null
     },
     {
       "rank": 19,
-      "track": "+1",
-      "artist": "Justin Bieber - Mistletoe",
-      "streams": 416,
+      "track": "+2",
+      "artist": "John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
+      "streams": 201,
       "url": null
     },
     {
       "rank": 20,
-      "track": "+1",
-      "artist": "Darlene Love - Christmas (Baby Please Come Home)",
-      "streams": 208,
+      "track": "=",
+      "artist": "Justin Bieber - Mistletoe",
+      "streams": 423,
       "url": null
     }
   ]
