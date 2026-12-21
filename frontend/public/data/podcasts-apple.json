@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "platform": "Apple Podcasts",
   "scope": "US",
   "source": "Apple Marketing Tools",
@@ -16,8 +16,8 @@
     },
     {
       "rank": 3,
-      "name": "Pardon My Take",
-      "publisher": "Barstool Sports"
+      "name": "The Joe Rogan Experience",
+      "publisher": "Joe Rogan"
     },
     {
       "rank": 4,
@@ -26,83 +26,83 @@
     },
     {
       "rank": 5,
-      "name": "The Joe Rogan Experience",
-      "publisher": "Joe Rogan"
-    },
-    {
-      "rank": 6,
-      "name": "The Bill Simmons Podcast",
-      "publisher": "The Ringer"
-    },
-    {
-      "rank": 7,
       "name": "Dateline NBC",
       "publisher": "NBC News"
     },
     {
-      "rank": 8,
-      "name": "SmartLess",
-      "publisher": "Jason Bateman, Sean Hayes, Will Arnett"
-    },
-    {
-      "rank": 9,
-      "name": "Morbid",
-      "publisher": "Ash Kelley & Alaina Urquhart"
-    },
-    {
-      "rank": 10,
-      "name": "This American Life",
-      "publisher": "This American Life"
-    },
-    {
-      "rank": 11,
+      "rank": 6,
       "name": "Pod Save America",
       "publisher": "Pod Save America"
     },
     {
-      "rank": 12,
-      "name": "48 Hours",
-      "publisher": "48 Hours"
+      "rank": 7,
+      "name": "Morbid",
+      "publisher": "Ash Kelley & Alaina Urquhart"
     },
     {
-      "rank": 13,
+      "rank": 8,
+      "name": "Pardon My Take",
+      "publisher": "Barstool Sports"
+    },
+    {
+      "rank": 9,
+      "name": "This American Life",
+      "publisher": "This American Life"
+    },
+    {
+      "rank": 10,
       "name": "The Rest Is History",
       "publisher": "Goalhanger"
     },
     {
-      "rank": 14,
+      "rank": 11,
       "name": "20/20",
       "publisher": "ABC News"
     },
     {
+      "rank": 12,
+      "name": "The Bill Simmons Podcast",
+      "publisher": "The Ringer"
+    },
+    {
+      "rank": 13,
+      "name": "Stuff You Should Know",
+      "publisher": "iHeartPodcasts"
+    },
+    {
+      "rank": 14,
+      "name": "48 Hours",
+      "publisher": "48 Hours"
+    },
+    {
       "rank": 15,
-      "name": "The Toast",
-      "publisher": "Dear Media"
+      "name": "The Bible in a Year (with Fr. Mike Schmitz)",
+      "publisher": "Ascension"
     },
     {
       "rank": 16,
-      "name": "The Megyn Kelly Show",
-      "publisher": "SiriusXM"
+      "name": "SmartLess",
+      "publisher": "Jason Bateman, Sean Hayes, Will Arnett"
     },
     {
       "rank": 17,
-      "name": "The Shawn Ryan Show",
-      "publisher": "Shawn Ryan"
+      "name": "Snapped: Women Who Murder",
+      "publisher": "Oxygen"
     },
     {
       "rank": 18,
-      "name": "The Bulwark Daily",
-      "publisher": "The Bulwark"
+      "name": "The MeidasTouch Podcast",
+      "publisher": "MeidasTouch Network"
     },
     {
       "rank": 19,
-      "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
-      "publisher": "Exactly Right and iHeartPodcasts"
+      "name": "The Mel Robbins Podcast",
+      "publisher": "Mel Robbins"
     },
     {
       "rank": 20,
-      "name": "The Mel Robbins Podcast",
-      "publisher": "Mel Robbins"
+      "name": "The Bulwark Daily",
+      "publisher": "The Bulwark"
     }
   ]
 }
