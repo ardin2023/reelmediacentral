@@ -1,208 +1,208 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "platform": "Apple Music",
   "scope": "US",
   "source": "Apple Marketing Tools",
   "items": [
     {
       "rank": 1,
-      "track": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey"
-    },
-    {
-      "rank": 2,
-      "track": "Jingle Bell Rock",
-      "artist": "Bobby Helms"
-    },
-    {
-      "rank": 3,
-      "track": "Underneath the Tree",
-      "artist": "Kelly Clarkson"
-    },
-    {
-      "rank": 4,
-      "track": "Sleigh Ride",
-      "artist": "The Ronettes"
-    },
-    {
-      "rank": 5,
-      "track": "Rockin' Around the Christmas Tree (Single)",
-      "artist": "Brenda Lee"
-    },
-    {
-      "rank": 6,
-      "track": "Rudolph the Red-Nosed Reindeer",
-      "artist": "Gene Autry"
-    },
-    {
-      "rank": 7,
-      "track": "The Christmas Song (Merry Christmas to You)",
-      "artist": "Nat \"King\" Cole"
-    },
-    {
-      "rank": 8,
-      "track": "Let It Snow! Let It Snow! Let It Snow!",
-      "artist": "Dean Martin"
-    },
-    {
-      "rank": 9,
-      "track": "It's the Most Wonderful Time of the Year",
-      "artist": "Andy Williams"
-    },
-    {
-      "rank": 10,
-      "track": "Like It's Christmas",
-      "artist": "Jonas Brothers"
-    },
-    {
-      "rank": 11,
-      "track": "Last Christmas (Single Version)",
-      "artist": "Wham!"
-    },
-    {
-      "rank": 12,
-      "track": "Santa Tell Me",
-      "artist": "Ariana Grande"
-    },
-    {
-      "rank": 13,
-      "track": "Step into Christmas",
-      "artist": "Elton John"
-    },
-    {
-      "rank": 14,
-      "track": "It's Beginning To Look a Lot Like Christmas",
-      "artist": "Michael Bublé"
-    },
-    {
-      "rank": 15,
-      "track": "Please Come Home for Christmas",
-      "artist": "Eagles"
-    },
-    {
-      "rank": 16,
-      "track": "Mistletoe",
-      "artist": "Justin Bieber"
-    },
-    {
-      "rank": 17,
-      "track": "Christmas (Baby Please Come Home)",
-      "artist": "Darlene Love"
-    },
-    {
-      "rank": 18,
-      "track": "A Holly Jolly Christmas (Single Version)",
-      "artist": "Burl Ives"
-    },
-    {
-      "rank": 19,
       "track": "Choosin' Texas",
       "artist": "Ella Langley"
     },
     {
-      "rank": 20,
-      "track": "Last Christmas",
-      "artist": "Wham!"
+      "rank": 2,
+      "track": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey"
     },
     {
-      "rank": 21,
-      "track": "Officially Christmas",
-      "artist": "Dan + Shay"
-    },
-    {
-      "rank": 22,
-      "track": "Run Rudolph Run",
-      "artist": "Chuck Berry"
-    },
-    {
-      "rank": 23,
-      "track": "What Christmas Means To Me",
-      "artist": "Stevie Wonder"
-    },
-    {
-      "rank": 24,
-      "track": "Santa Baby",
-      "artist": "Eartha Kitt"
-    },
-    {
-      "rank": 25,
-      "track": "Feliz Navidad",
-      "artist": "José Feliciano"
-    },
-    {
-      "rank": 26,
-      "track": "Here Comes Santa Claus (Down Santa Claus Lane)",
-      "artist": "Doris Day"
-    },
-    {
-      "rank": 27,
-      "track": "Christmas Tree Farm",
-      "artist": "Taylor Swift"
-    },
-    {
-      "rank": 28,
-      "track": "VOGUE (feat. Tame Impala & FKA twigs)",
-      "artist": "Don Toliver"
-    },
-    {
-      "rank": 29,
-      "track": "Santa Claus Is Coming To Town",
-      "artist": "Jackson 5"
-    },
-    {
-      "rank": 30,
-      "track": "Cozy Little Christmas",
-      "artist": "Katy Perry"
-    },
-    {
-      "rank": 31,
-      "track": "This Christmas",
-      "artist": "Donny Hathaway"
-    },
-    {
-      "rank": 32,
-      "track": "White Christmas",
-      "artist": "Bing Crosby"
-    },
-    {
-      "rank": 33,
-      "track": "You Make It Feel Like Christmas (feat. Blake Shelton)",
-      "artist": "Gwen Stefani"
-    },
-    {
-      "rank": 34,
-      "track": "In A Minute",
-      "artist": "Lil Baby"
-    },
-    {
-      "rank": 35,
-      "track": "Freestyle",
-      "artist": "Lil Baby"
-    },
-    {
-      "rank": 36,
-      "track": "Last Thing You Need",
+      "rank": 3,
+      "track": "Been By Now",
       "artist": "Morgan Wallen"
     },
     {
-      "rank": 37,
+      "rank": 4,
       "track": "Janice STFU",
       "artist": "Drake"
     },
     {
-      "rank": 38,
-      "track": "Santa, Can't You Hear Me",
-      "artist": "Kelly Clarkson & Ariana Grande"
+      "rank": 5,
+      "track": "In A Minute",
+      "artist": "Lil Baby"
     },
     {
-      "rank": 39,
+      "rank": 6,
+      "track": "Last Thing You Need",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "rank": 7,
+      "track": "Freestyle",
+      "artist": "Lil Baby"
+    },
+    {
+      "rank": 8,
+      "track": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "artist": "Don Toliver"
+    },
+    {
+      "rank": 9,
+      "track": "WAIT FOR U (feat. Drake & Tems)",
+      "artist": "Future"
+    },
+    {
+      "rank": 10,
+      "track": "the cure",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "rank": 11,
+      "track": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+      "artist": "Future"
+    },
+    {
+      "rank": 12,
       "track": "BbY WOW",
       "artist": "KAROL G, Judeline & rusowsky"
     },
     {
+      "rank": 13,
+      "track": "Best I Ever Had",
+      "artist": "Drake"
+    },
+    {
+      "rank": 14,
+      "track": "Marvins Room",
+      "artist": "Drake"
+    },
+    {
+      "rank": 15,
+      "track": "stupid song",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "rank": 16,
+      "track": "Housewife",
+      "artist": "Tate McRae"
+    },
+    {
+      "rank": 17,
+      "track": "Frozen",
+      "artist": "Lil Baby"
+    },
+    {
+      "rank": 18,
+      "track": "Jingle Bell Rock",
+      "artist": "Bobby Helms"
+    },
+    {
+      "rank": 19,
+      "track": "deja vu",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "rank": 20,
+      "track": "Wicked Games",
+      "artist": "The Weeknd"
+    },
+    {
+      "rank": 21,
+      "track": "Power Trip (feat. Miguel)",
+      "artist": "J. Cole"
+    },
+    {
+      "rank": 22,
+      "track": "A Couple Minutes",
+      "artist": "Olivia Dean"
+    },
+    {
+      "rank": 23,
+      "track": "March Madness",
+      "artist": "Future"
+    },
+    {
+      "rank": 24,
+      "track": "MSG (feat. SZA)",
+      "artist": "Don Toliver"
+    },
+    {
+      "rank": 25,
+      "track": "Be Her",
+      "artist": "Ella Langley"
+    },
+    {
+      "rank": 26,
+      "track": "I Can't Love You Anymore",
+      "artist": "Ella Langley & Morgan Wallen"
+    },
+    {
+      "rank": 27,
+      "track": "Wants and Needs (feat. Lil Baby)",
+      "artist": "Drake"
+    },
+    {
+      "rank": 28,
+      "track": "I'm The Problem",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "rank": 29,
+      "track": "I'M DAT N***A",
+      "artist": "Future"
+    },
+    {
+      "rank": 30,
+      "track": "Kacey Talk",
+      "artist": "YoungBoy Never Broke Again"
+    },
+    {
+      "rank": 31,
+      "track": "Girls Need Love",
+      "artist": "Summer Walker"
+    },
+    {
+      "rank": 32,
+      "track": "Underneath the Tree",
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "rank": 33,
+      "track": "Lies (feat. Lana Del Rey)",
+      "artist": "Zach Bryan & Lana Del Rey"
+    },
+    {
+      "rank": 34,
+      "track": "Stick Talk",
+      "artist": "Future"
+    },
+    {
+      "rank": 35,
+      "track": "Snooze",
+      "artist": "SZA"
+    },
+    {
+      "rank": 36,
+      "track": "Sum 2 Prove",
+      "artist": "Lil Baby"
+    },
+    {
+      "rank": 37,
+      "track": "Don't We",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "rank": 38,
+      "track": "Right On",
+      "artist": "Lil Baby"
+    },
+    {
+      "rank": 39,
+      "track": "Solar Eclipse",
+      "artist": "Drake & Don Toliver"
+    },
+    {
       "rank": 40,
-      "track": "Merry Christmas",
-      "artist": "Ed Sheeran & Elton John"
+      "track": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams"
     }
   ]
 }
