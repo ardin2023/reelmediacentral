@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "platform": "Apple Podcasts",
   "scope": "US",
   "source": "Apple Marketing Tools",
   "items": [
     {
       "rank": 1,
-      "name": "The Daily",
-      "publisher": "The New York Times"
+      "name": "Crime Junkie",
+      "publisher": "Audiochuck"
     },
     {
       "rank": 2,
-      "name": "Crime Junkie",
-      "publisher": "Audiochuck"
+      "name": "The Daily",
+      "publisher": "The New York Times"
     },
     {
       "rank": 3,
@@ -31,8 +31,8 @@
     },
     {
       "rank": 6,
-      "name": "Pod Save America",
-      "publisher": "Pod Save America"
+      "name": "This American Life",
+      "publisher": "This American Life"
     },
     {
       "rank": 7,
@@ -41,68 +41,68 @@
     },
     {
       "rank": 8,
-      "name": "Pardon My Take",
-      "publisher": "Barstool Sports"
-    },
-    {
-      "rank": 9,
-      "name": "This American Life",
-      "publisher": "This American Life"
-    },
-    {
-      "rank": 10,
       "name": "The Rest Is History",
       "publisher": "Goalhanger"
     },
     {
-      "rank": 11,
-      "name": "20/20",
-      "publisher": "ABC News"
-    },
-    {
-      "rank": 12,
-      "name": "The Bill Simmons Podcast",
-      "publisher": "The Ringer"
-    },
-    {
-      "rank": 13,
+      "rank": 9,
       "name": "Stuff You Should Know",
       "publisher": "iHeartPodcasts"
     },
     {
+      "rank": 10,
+      "name": "Pardon My Take",
+      "publisher": "Barstool Sports"
+    },
+    {
+      "rank": 11,
+      "name": "The Bill Simmons Podcast",
+      "publisher": "The Ringer"
+    },
+    {
+      "rank": 12,
+      "name": "20/20",
+      "publisher": "ABC News"
+    },
+    {
+      "rank": 13,
+      "name": "The Shawn Ryan Show",
+      "publisher": "Shawn Ryan"
+    },
+    {
       "rank": 14,
-      "name": "48 Hours",
-      "publisher": "48 Hours"
-    },
-    {
-      "rank": 15,
-      "name": "The Bible in a Year (with Fr. Mike Schmitz)",
-      "publisher": "Ascension"
-    },
-    {
-      "rank": 16,
-      "name": "SmartLess",
-      "publisher": "Jason Bateman, Sean Hayes, Will Arnett"
-    },
-    {
-      "rank": 17,
       "name": "Snapped: Women Who Murder",
       "publisher": "Oxygen"
     },
     {
-      "rank": 18,
+      "rank": 15,
+      "name": "48 Hours",
+      "publisher": "48 Hours"
+    },
+    {
+      "rank": 16,
       "name": "The MeidasTouch Podcast",
       "publisher": "MeidasTouch Network"
     },
     {
+      "rank": 17,
+      "name": "The Bible in a Year (with Fr. Mike Schmitz)",
+      "publisher": "Ascension"
+    },
+    {
+      "rank": 18,
+      "name": "Good Hang with Amy Poehler",
+      "publisher": "The Ringer"
+    },
+    {
       "rank": 19,
-      "name": "The Mel Robbins Podcast",
-      "publisher": "Mel Robbins"
+      "name": "MrBallen Podcast: Strange, Dark & Mysterious Stories",
+      "publisher": "Ballen Studios"
     },
     {
       "rank": 20,
-      "name": "The Bulwark Daily",
-      "publisher": "The Bulwark"
+      "name": "The Mel Robbins Podcast",
+      "publisher": "Mel Robbins"
     }
   ]
 }
